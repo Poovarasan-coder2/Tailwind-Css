@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poovarsan SP | Portfolio</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+tailwind.config = {
+theme: {
+extend: {
+keyframes: {
+glowLine: {
+'0%': { transform: 'translateX(-100%)' },
+'100%': { transform: 'translateX(100%)' },
+},
+slideInRight: {
+'0%': { transform: 'translateX(100%)', opacity: '0' },
+'100%': { transform: 'translateX(0)', opacity: '1' },
+},
+fadeInUp: {
+'0%': { transform: 'translateY(20px)', opacity: '0' },
+'100%': { transform: 'translateY(0)', opacity: '1' },
+}
+},
+animation: {
+'glow-scan': 'glowLine 3s linear infinite',
+'hero-entrance': 'slideInRight 1s ease-out forwards',
+'fade-in-up': 'fadeInUp 0.8s ease-out forwards'
+}
+}
+}
+}
+</script>
+
+<style>
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background-color:#0f172a;
+background-image:
+radial-gradient(at 0% 0%, rgba(30,58,138,0.4) 0, transparent 50%),
+radial-gradient(at 100% 100%, rgba(88,28,135,0.4) 0, transparent 50%);
+background-attachment:fixed;
+}
+
+.separator{
+height:1px;
+width:100%;
+background:rgba(255,255,255,0.1);
+position:relative;
+overflow:hidden;
+}
+
+.separator::after{
+content:'';
+position:absolute;
+top:0;
+left:0;
+width:30%;
+height:100%;
+background:linear-gradient(90deg,transparent,#3b82f6,transparent);
+animation:glow-scan 3s linear infinite;
+}
+
+</style>
+</head>
+
+<body class="text-gray-800 overflow-x-hidden">
+
+<nav class="bg-blue-600/90 backdrop-blur-md text-white p-4 flex justify-between items-center sticky top-0 z-50 shadow-md">
+
+<h1 class="text-xl font-bold">My Portfolio</h1>
+
+<ul class="hidden md:flex space-x-6 text-sm font-medium">
+<li><a href="#about" class="hover:text-blue-200 transition">About</a></li>
+<li><a href="#skills" class="hover:text-blue-200 transition">Skills</a></li>
+<li><a href="#projects" class="hover:text-blue-200 transition">Projects</a></li>
+<li><a href="#certifications" class="hover:text-blue-200 transition">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="min-h-[75vh] flex items-center justify-center px-6 py-16 overflow-hidden">
+
+<div class="flex flex-col items-center gap-12 max-w-5xl w-full animate-hero-entrance bg-white/10 p-10 rounded-3xl backdrop-blur-md shadow-2xl border border-white/20">
+
+<div class="text-center">
+
+<h2 class="text-4xl md:text-5xl font-black text-white leading-tight">Poovarsan SP</h2>
+
+<p class="text-xl text-blue-400 font-bold mt-2 tracking-wide uppercase">
+Computer Science Student
+</p>
+
+<div class="mt-8 flex flex-wrap justify-center gap-3">
+
+<a href="https://linkedin.com" target="_blank"
+class="bg-blue-600 text-white px-5 py-2.5 rounded-xl hover:bg-blue-700 transition-all hover:-translate-y-1 shadow-md font-semibold">
+LinkedIn
+</a>
+
+<a href="https://github.com" target="_blank"
+class="bg-gray-900 text-white px-5 py-2.5 rounded-xl hover:bg-black transition-all hover:-translate-y-1 shadow-md font-semibold">
+GitHub
+</a>
+
+<a href="https://x.com" target="_blank"
+class="bg-black text-white px-5 py-2.5 rounded-xl hover:bg-gray-800 transition-all hover:-translate-y-1 shadow-md font-semibold text-sm">
+X (Twitter)
+</a>
+
+<a href="mailto:poovarasansp.24msc@kongu.edu"
+class="bg-red-500 text-white px-5 py-2.5 rounded-xl hover:bg-red-600 transition-all hover:-translate-y-1 shadow-md font-semibold">
+Gmail
+</a>
+
+</div>
+</div>
+</div>
+</section>
+
+<div class="separator"></div>
+
+<section id="about" class="py-20 px-10 animate-fade-in-up">
+
+<div class="max-w-4xl mx-auto text-center bg-white/80 p-10 rounded-3xl shadow-sm backdrop-blur-md border border-white/40">
+
+<h2 class="text-3xl font-bold mb-6 inline-block border-b-4 border-blue-600 pb-2 text-gray-900">
+About Me
+</h2>
+
+<p class="text-lg text-gray-700 leading-relaxed mt-4">
+
+I am a passionate Computer Science student interested in building modern
+web applications and solving real-world problems using technology.
+
+I enjoy learning programming languages, creating web projects,
+and exploring new technologies.
+
+</p>
+
+</div>
+</section>
+
+<div class="separator"></div>
+
+<section id="skills" class="py-20 px-10 animate-fade-in-up">
+
+<div class="max-w-6xl mx-auto text-center">
+
+<h2 class="text-3xl font-bold mb-10 inline-block border-b-4 border-blue-600 pb-2 text-white">
+Technical Skills
+</h2>
+
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+<div class="bg-white p-6 rounded-2xl shadow-sm border-b-4 border-blue-400">
+<p class="font-bold text-gray-800">Frontend</p>
+<p class="text-sm text-gray-500 mt-2">HTML, CSS, JavaScript</p>
+</div>
+
+<div class="bg-white p-6 rounded-2xl shadow-sm border-b-4 border-green-400">
+<p class="font-bold text-gray-800">Languages</p>
+<p class="text-sm text-gray-500 mt-2">C, Python, Java</p>
+</div>
+
+<div class="bg-white p-6 rounded-2xl shadow-sm border-b-4 border-purple-400">
+<p class="font-bold text-gray-800">Database</p>
+<p class="text-sm text-gray-500 mt-2">MySQL</p>
+</div>
+
+<div class="bg-white p-6 rounded-2xl shadow-sm border-b-4 border-red-400">
+<p class="font-bold text-gray-800">Tools</p>
+<p class="text-sm text-gray-500 mt-2">Git, GitHub, VS Code</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<div class="separator"></div>
+
+<section id="projects" class="py-20 px-10 animate-fade-in-up">
+
+<div class="max-w-6xl mx-auto text-center">
+
+<h2 class="text-3xl font-bold mb-10 inline-block border-b-4 border-blue-600 pb-2 text-white">
+Projects
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8 text-left">
+
+<div class="bg-white p-8 rounded-2xl shadow-lg">
+<h3 class="text-xl font-bold mb-3">Student Portal</h3>
+<p class="text-gray-600">
+A simple student management system built using web technologies.
+</p>
+</div>
+
+<div class="bg-white p-8 rounded-2xl shadow-lg">
+<h3 class="text-xl font-bold mb-3">Medicine Reminder</h3>
+<p class="text-gray-600">
+An application that reminds users to take medicines on time.
+</p>
+</div>
+
+<div class="bg-white p-8 rounded-2xl shadow-lg">
+<h3 class="text-xl font-bold mb-3">Data Dashboard</h3>
+<p class="text-gray-600">
+A dashboard that visualizes data using Python libraries.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<div class="separator"></div>
+
+<section id="contact" class="py-20 px-10 animate-fade-in-up">
+
+<div class="max-w-4xl mx-auto text-center">
+
+<h2 class="text-3xl font-bold mb-10 inline-block border-b-4 border-blue-600 pb-2 text-white">
+Contact
+</h2>
+
+<div class="bg-white p-10 rounded-3xl shadow-2xl">
+
+<p class="mb-4">
+<strong>Email:</strong>
+<a href="mailto:poovarasansp.24msc@kongu.edu" class="text-blue-600">
+poovarasansp.24msc@kongu.edu
+</a>
+</p>
+
+<p>
+<strong>Phone:</strong>
++91 XXXXX XXXXX
+</p>
+
+</div>
+
+</div>
+</section>
+
+<footer class="bg-gray-900 text-white text-center p-12 mt-20">
+
+<p class="text-lg font-bold mb-4">Poovarsan SP</p>
+
+<p class="text-xs opacity-40">
+© 2026 | Built with Tailwind CSS
+</p>
+
+</footer>
+
+</body>
+</html>
